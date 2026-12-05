@@ -57,7 +57,7 @@ EOT
   fi
 
   if [ -f "${APP_DATA}/config.ini" ]; then
-    sed -i -E 's/dev(")?$/main\1/' "${APP_DATA}/config.ini"
+    sed -i -E 's/^branch = "?dev"?$/branch = main/' "${APP_DATA}/config.ini"
     sed -i -E 's/^cur_commit_hash = .*$/cur_commit_hash = "docker (official)"/' "${APP_DATA}/config.ini"
     sed -i -E 's/^cur_commit_branch = .*$/cur_commit_branch = "main"/' "${APP_DATA}/config.ini"
   fi

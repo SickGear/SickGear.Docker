@@ -265,6 +265,7 @@ The last two parameters declare container names to watch and update.
 <a id="versions" name="versions"></a>
 ## Versions
 
+* **2026-12-05:** - Fix the start script changing any setting that ends in "dev" to "main", it now changes only the branch.
 * **2026-12-05:** - Fix a config.ini from an older install keeping its commit hash, which showed "commits behind" in the update banner.
 * **2026-11-27:** - Add rtls, so ECH works on platforms with a wheel: amd64, arm64, arm/v7, 386, riscv64.
 * **2026-11-22:** - Rebuild latest automatically within a day of a new SickGear release.

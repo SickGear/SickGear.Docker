@@ -63,7 +63,7 @@ EOT
   su-exec ${APP_UIDGID} git pull
 
   if [ -f "${APP_DATA}/config.ini" ]; then
-    su-exec ${APP_UIDGID} sed -i -E 's/main(")?$/dev\1/' "${APP_DATA}/config.ini"
+    su-exec ${APP_UIDGID} sed -i -E 's/^branch = "?main"?$/branch = dev/' "${APP_DATA}/config.ini"
     su-exec ${APP_UIDGID} sed -i -E 's/cur_commit_hash = .*$/cur_commit_hash = '$(su-exec ${APP_UIDGID} git rev-parse HEAD)'/' "${APP_DATA}/config.ini"
     su-exec ${APP_UIDGID} sed -i -E 's/cur_commit_branch = .*$/cur_commit_branch = dev/' "${APP_DATA}/config.ini"
   fi

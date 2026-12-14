@@ -267,6 +267,7 @@ The last two parameters declare container names to watch and update.
 <a id="versions" name="versions"></a>
 ## Versions
 
+* **2026-12-14:** - Bump UnRAR 7.23 to 7.30, a security update.
 * **2026-12-05:** - Fix the start script changing any setting that ends in "main" to "dev", it now changes only the branch.
 * **2026-11-27:** - Add rtls, so ECH works on platforms with a wheel: amd64, arm64, arm/v7, 386, riscv64.
 * **2026-11-22:** - Rebuild latest automatically within a day of a new SickGear release.

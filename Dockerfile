@@ -4,8 +4,8 @@ RUN \
 	echo "*** Build Unrar ***" \
 	&& apk add --quiet --update --no-progress curl g++ make \
 	&& mkdir -p /tmp/unrar \
-	&& curl -sL -o /tmp/unrarsrc.tar.gz "https://raw.githubusercontent.com/wiki/SickGear/SickGear/packages/www.rarlab.com/rar/unrarsrc-7.2.7.tar.gz" \
-	&& echo "01d903a7dcf413cb2925696d7796e48e38d471f79bfe7ef3ad2aebf6c12dbefd  /tmp/unrarsrc.tar.gz" \
+	&& curl -sL -o /tmp/unrarsrc.tar.gz "https://raw.githubusercontent.com/wiki/SickGear/SickGear/packages/www.rarlab.com/rar/unrarsrc-7.3.3.tar.gz" \
+	&& echo "d4221a218c58be33154e0aba4249b6f5eb022e9f72fa7ba3d61906f63be8c970  /tmp/unrarsrc.tar.gz" \
 		| sha256sum -c - \
 	&& tar xzf /tmp/unrarsrc.tar.gz -C /tmp/unrar --strip-components=1 \
 	&& cd /tmp/unrar \

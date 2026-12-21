@@ -38,7 +38,7 @@ RUN \
 	&& apk add --quiet --update --no-progress --virtual=build-deps7 python3-dev \
 	&& apk add --update --no-progress \
 		ca-certificates   libxml2   libxslt   su-exec   tzdata \
-		py3-brotli   py3-cffi   py3-cryptography   py3-lxml   py3-orjson   py3-rapidfuzz \
+		py3-brotli   py3-cffi   py3-cryptography   py3-lxml   py3-rapidfuzz \
 	&& unrar \
 		| awk '/^UNRAR/ {print $0;exit}' \
 	&& echo "-------------------------------------------" \

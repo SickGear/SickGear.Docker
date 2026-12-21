@@ -265,6 +265,7 @@ The last two parameters declare container names to watch and update.
 <a id="versions" name="versions"></a>
 ## Versions
 
+* **2026-12-21:** - Remove orjson, unused by SickGear since 3.37.12.
 * **2026-12-14:** - Bump UnRAR 7.23 to 7.30, a security update.
 * **2026-12-05:** - Fix the start script changing any setting that ends in "dev" to "main", it now changes only the branch.
 * **2026-12-05:** - Fix a config.ini from an older install keeping its commit hash, which showed "commits behind" in the update banner.
